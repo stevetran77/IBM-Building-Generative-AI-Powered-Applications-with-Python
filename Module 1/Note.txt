@@ -1,0 +1,9 @@
+What I learned from Module  1
+- Core Generative AI Models (VAEs,  GANs, Transformer-Based and Diffusion) 
+- The benefit of foundation models and their characteristics
+- Capstone Project (to build an simple application to capture the description of an image using a pre-trained model)
+
+Tech stack:
+- Language: Python
+- AI Model: BLIP
+- Gradio: create user interface

@@ -1,0 +1,1 @@
+This repositories records my notes, project related to the Course "Building Generative AI-Powered Applications with Python" from IBM.
